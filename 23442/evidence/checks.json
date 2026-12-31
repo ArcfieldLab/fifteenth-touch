@@ -1,0 +1,839 @@
+{
+ "blend": "fifteenth-touch.blend",
+ "blender": "Blender 4.5.18 LTS",
+ "system": "macOS 15.8.4",
+ "chip": "Apple M4 Pro",
+ "verify_last_line": "VERIFY_OK {\"blender\": \"4.5.18 LTS\", \"checks\": 31, \"failed\": {}, \"seconds\": 138.0}",
+ "results": {
+  "scene_setup": {
+   "fps": 24,
+   "frames": 132,
+   "units": "metric, 1 unit = 1 m"
+  },
+  "lighting": {
+   "lamps": 8,
+   "cameras": 12
+  },
+  "materials": {
+   "materials": 38,
+   "nodes": 475,
+   "pictures": 3,
+   "modifiers": 83,
+   "curves": 20
+  },
+  "shape_keys": {
+   "keys": 25,
+   "set_by_hand": 12
+  },
+  "inventory": {
+   "modifiers": 83,
+   "constraints": 12,
+   "drivers": 23,
+   "bones": 64,
+   "deform_bones": 52,
+   "materials": 38,
+   "node_groups": 11,
+   "actions": 3,
+   "shape_keys": 30,
+   "images": 3,
+   "cameras": 12,
+   "lights": 6,
+   "collections": 7
+  },
+  "visibility": {
+   "objects": 104
+  },
+  "clean_file": {
+   "images_packed": 3
+  },
+  "mesh_quality": {
+   "meshes": 48
+  },
+  "layout": {
+   "worst_mm": 0.007,
+   "part": "Zip pull"
+  },
+  "controls_map": {
+   "controls": 15,
+   "channels": 23
+  },
+  "expressions": {
+   "blink_L": 8.35,
+   "blink_R": 7.88,
+   "brow_raise": 6.07,
+   "brow_furrow": 4.89,
+   "smile": 13.14,
+   "lips_press": 2.43,
+   "nostril_flare": 2.19,
+   "lower_lid": 3.33
+  },
+  "gaze": {
+   "worst_deg": 0,
+   "limits_deg": [
+    32,
+    22
+   ]
+  },
+  "blink": {
+   "open_mm_L": 8.95,
+   "closed_gap_mm_L": 0.055,
+   "least_clearance_mm_L": 0.011,
+   "open_mm_R": 7.84,
+   "closed_gap_mm_R": 0.0,
+   "least_clearance_mm_R": 0.076
+  },
+  "inner_corner": {
+   "rays": 98658,
+   "holes": 0,
+   "red_when_shut": 0
+  },
+  "head_turn": {
+   "Hair": 0.0,
+   "Hairline": 0.046,
+   "Flyaways": 0.066,
+   "Sideburns": 0.0,
+   "Brows": 0.0,
+   "Lashes": 0.0,
+   "Lower lashes": 0.0,
+   "Vellus": 0.013
+  },
+  "hair_controls": {
+   "flyaways_1": 700,
+   "flyaways_2": 1400,
+   "flyaways_0": 0,
+   "flyaways_3": 2100,
+   "Bun_1_mm": 108.1,
+   "Bun core_1_mm": 74.0,
+   "Bun_0.7_mm": 75.7,
+   "Bun core_0.7_mm": 51.8,
+   "Bun_1.3_mm": 140.6,
+   "Bun core_1.3_mm": 96.2,
+   "scalp_strands": 44800,
+   "bun_core_covered": true
+  },
+  "sweat": {
+   "beads_1": 330,
+   "beads_0.5": 165,
+   "beads_0": 0,
+   "beads_1.5": 495,
+   "off_skin_mm": 0.058
+  },
+  "hands_on_props": {
+   "Glove": {
+    "thumb": 0.09,
+    "index": 0.06,
+    "middle": 0.66,
+    "ring": -0.22,
+    "little": 0.47
+   },
+   "Skin": {
+    "thumb": -0.31,
+    "index": -0.04,
+    "middle": -0.23,
+    "ring": -0.42,
+    "little": -0.06
+   },
+   "range_mm": [
+    -0.42,
+    0.66
+   ]
+  },
+  "wrist_turn": {
+   "Epee": {
+    "X": [
+     -0.22,
+     0.66
+    ],
+    "Z": [
+     -0.22,
+     0.66
+    ]
+   },
+   "Mask": {
+    "X": [
+     -0.42,
+     -0.04
+    ],
+    "Z": [
+     -0.42,
+     -0.04
+    ]
+   }
+  },
+  "layers": {
+   "breeches under jacket @1": [
+    2772,
+    0,
+    16.63
+   ],
+   "cuff in gauntlet @1": [
+    10233,
+    0,
+    6.25
+   ],
+   "wrist in left sleeve @1": [
+    1696,
+    0,
+    5.24
+   ],
+   "sock in breeches L @1": [
+    1095,
+    0,
+    2.51
+   ],
+   "sock in breeches R @1": [
+    1043,
+    0,
+    3.44
+   ],
+   "breeches under jacket @0": [
+    2665,
+    0,
+    16.13
+   ],
+   "cuff in gauntlet @0": [
+    9971,
+    0,
+    18.69
+   ],
+   "wrist in left sleeve @0": [
+    1445,
+    0,
+    5.89
+   ],
+   "sock in breeches L @0": [
+    842,
+    0,
+    3.74
+   ],
+   "sock in breeches R @0": [
+    836,
+    0,
+    3.87
+   ]
+  },
+  "no_penetration": {
+   "Epee blade / Breeches": 0.0,
+   "Epee blade / Socks": 0.0,
+   "Epee blade / Jacket": 0.0,
+   "Epee blade / Shoe upper.R": 0.0,
+   "Epee blade / Glove": 0.0,
+   "Epee bell guard / Breeches": 0.0,
+   "Epee bell guard / Jacket": 0.0,
+   "Mask rim / Jacket": 0.0,
+   "Mask bib / Jacket": 0.0,
+   "Mask rim / Breeches": 0.0,
+   "Mask bib / Breeches": 0.0,
+   "Skin / Mask rim": 0.42,
+   "glove to guard pad": 1.56,
+   "Mask wires / Jacket": 0.0,
+   "Mask wires / Skin": 0.0,
+   "Mask wires / Breeches": 0.0,
+   "bun 1 to collar": 30.3,
+   "bun 1.5 to collar": 19.4
+  },
+  "set_parts": {
+   "deepest_mm": 0.2,
+   "soles_mm": {
+    "L": 0.4,
+    "R": 0.4
+   }
+  },
+  "mask_wire": {
+   "1": 1.0,
+   "0.5": 0.5,
+   "1.8": 1.8
+  },
+  "folds": {
+   "Jacket": [
+    7.85,
+    34.97
+   ],
+   "Breeches": [
+    7.31,
+    41.47
+   ]
+  },
+  "breath": {
+   "chest_mm": 6.23,
+   "hem_mm": 0.58
+  },
+  "drape_lab": {
+   "Jacket key mm": 0.018,
+   "Breeches key mm": 0.001,
+   "Jacket rerun mm": [
+    0.0,
+    0.0
+   ],
+   "Breeches rerun mm": [
+    0.0,
+    0.0
+   ],
+   "seconds": 71.3
+  },
+  "no_hidden_body": {
+   "skin_faces": 4393
+  },
+  "skin_native": {
+   "cage": 4427,
+   "sculpt": 281170
+  },
+  "loop": {
+   "seam_mm": 0.0,
+   "last_step_mm": 0.05
+  },
+  "performance": {
+   "feet_mm": 0.0,
+   "tip_mm": 13.5,
+   "gaze_travel_deg": 32.3,
+   "breaths": 3,
+   "blinks": 1
+  },
+  "limbs": {
+   "hand.R": 0.009,
+   "hand.L": 0.004,
+   "foot.L": 0.014,
+   "foot.R": 0.015
+  }
+ },
+ "mutations": {
+  "note": "布料的两例跑了全部 31 项，其余各例跑了除 drape_lab 以外的 30 项",
+  "total": 43,
+  "rejected": 43,
+  "caught_by_expected": 43,
+  "cases": [
+   {
+    "id": "swap_blink",
+    "change": "左右眨眼的驱动接反（含弧线修正）",
+    "expected_check": "controls_map+blink",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "blink": "eye L: 8.95 mm open at blink 1",
+     "controls_map": "blink_L moved ['Skin/blinkArc_R', 'Skin/blink_R'], wanted ['Skin/blinkArc_L', 'Skin/blink_L']",
+     "expressions": "blink_L moves the wrong place [-0.034, -0.133, 1.538]"
+    }
+   },
+   {
+    "id": "arc_only",
+    "change": "只把两个弧线修正的驱动接反",
+    "expected_check": "controls_map+blink",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "blink": "eye L: lid 0.570 mm inside the eyeball",
+     "controls_map": "blink_L moved ['Skin/blinkArc_R', 'Skin/blink_L'], wanted ['Skin/blinkArc_L', 'Skin/blink_L']"
+    }
+   },
+   {
+    "id": "swap_brows",
+    "change": "眉抬和眉蹙的驱动接反",
+    "expected_check": "controls_map",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "controls_map": "brow_raise moved ['Skin/brow_furrow'], wanted ['Skin/brow_raise']",
+     "expressions": "brows go down",
+     "layout": "Brows is 1.46 mm away from its place"
+    }
+   },
+   {
+    "id": "wire_half",
+    "change": "网丝粗细的驱动只给一半",
+    "expected_check": "mask_wire+controls_map",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "controls_map": "mask_wire_mm -> Mask mesh wires/Mask Wire: 0.0008, wanted 0.0016 +- 1e-05",
+     "mask_wire": "mask_wire_mm 1.0: 0.5000, wanted 1.0000 +- 0.01"
+    }
+   },
+   {
+    "id": "bun_core_loose",
+    "change": "删掉髻芯的驱动，控制值只带动发束",
+    "expected_check": "hair_controls+controls_map",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "controls_map": "bun_size moved ['Bun/Bun Size'], wanted ['Bun core/Bun Size', 'Bun/Bun Size']",
+     "hair_controls": "bun_size 0.7: Bun core: 1.0000, wanted 0.7000 +- 0.01",
+     "inventory": "counts differ (got, wanted): {'drivers': (22, 23)}",
+     "materials": "object Bun core: modifier Bun Size is not as delivered"
+    }
+   },
+   {
+    "id": "eyeball_shift",
+    "change": "左眼球整体横移 1.5 mm",
+    "expected_check": "gaze+blink",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "blink": "eye L: lid 1.321 mm inside the eyeball",
+     "gaze": "eye L is 8.00 deg off the target at 0,0",
+     "inner_corner": "eye L: 19 rays fall through at gaze 0, blink 0; eye L: 10 rays fall through at gaze 0, blink 0.5; eye L: 77 rays fall through at gaze 25, blink 0; eye L: 38 rays fall through at gaze 25, blink 0.5",
+     "layout": "Iris.L is 1.50 mm away from its place"
+    }
+   },
+   {
+    "id": "eyeball_shift_pair",
+    "change": "两只眼球整体前移 1 mm",
+    "expected_check": "blink",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "blink": "eye L: lid 0.848 mm inside the eyeball",
+     "gaze": "eye L is 0.68 deg off the target at 0,0",
+     "layout": "Iris.L is 1.00 mm away from its place"
+    }
+   },
+   {
+    "id": "del_track",
+    "change": "删掉右眼的跟踪约束",
+    "expected_check": "gaze+inventory",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "gaze": "eye R is 0.63 deg off the target at 0,0",
+     "inventory": "counts differ (got, wanted): {'constraints': ({'DAMPED_TRACK': 1, 'LIMIT_ROTATION': 2, 'IK': 4, 'COPY_ROTATION': 4}, {'DAMPED_TRACK': 2, 'LIMIT_ROTATION': 2, 'IK': 4, 'COPY_ROTATION': 4})}",
+     "layout": "Iris.R is 1.51 mm away from its place"
+    }
+   },
+   {
+    "id": "limits_open",
+    "change": "眼睛水平限位放宽到 60°",
+    "expected_check": "gaze",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "gaze": "eye L horizontal limit: 60.0001, wanted 32.0000 +- 0.8"
+    }
+   },
+   {
+    "id": "blink_weak",
+    "change": "左眨眼形态键减弱到 85%",
+    "expected_check": "blink",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "blink": "eye L: 1.22 mm open at blink 1",
+     "inner_corner": "eye L: caruncle shows on 2 rays with the eye shut, gaze -25; eye L: caruncle shows on 40 rays with the eye shut, gaze 0; eye L: caruncle shows on 40 rays with the eye shut, gaze 25",
+     "shape_keys": "Skin/blink_L mean move, mm: 0.0790, wanted 0.0929 +- 0.002"
+    }
+   },
+   {
+    "id": "hide_render",
+    "change": "剑身设成不渲染",
+    "expected_check": "visibility",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "visibility": "hidden: ['Epee blade']"
+    }
+   },
+   {
+    "id": "hide_viewport",
+    "change": "面罩镶边在视口隐藏",
+    "expected_check": "visibility",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "hands_on_props": "frame 1 Skin thumb: 822.84 mm from Mask rim",
+     "layout": "Mask rim is 979.42 mm away from its place",
+     "visibility": "hidden: ['Mask rim']",
+     "wrist_turn": "Skin: fingers off Mask rim after the turn {'thumb': 808.21, 'index': 752.59, 'middle': 730.33, 'ring': 724.62, 'little': 724.49}"
+    }
+   },
+   {
+    "id": "exclude_collection",
+    "change": "道具集合从视图层排除",
+    "expected_check": "visibility",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "controls_map": "mask_wire_mm moved [], wanted ['Mask mesh wires/Mask Wire']",
+     "hands_on_props": "frame 1 Glove thumb: 800.30 mm from Epee grip",
+     "layout": "Epee tip is 1785.86 mm away from its place",
+     "mask_wire": "TypeError: Expected an evaluated object",
+     "no_penetration": "ValueError: zero-size array to reduction operation maximum which has no identity",
+     "performance": "tip moves 0.0 mm",
+     "visibility": "The Fifteenth Touch: layer collections off: ['Props']",
+     "wrist_turn": "Epee does not follow the hand: 232.6 mm, 15.0 deg"
+    }
+   },
+   {
+    "id": "del_solidify",
+    "change": "删掉上衣的实体化修改器",
+    "expected_check": "inventory",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "inventory": "counts differ (got, wanted): {'modifiers': ({'BEVEL': 11, 'ARMATURE': 7, 'SUBSURF': 14, 'SOLIDIFY': 10, 'NODES': 35, 'CLOTH': 2, 'COLLISION': 1, 'ARRAY': 1, 'MULTIRES': 1}, {'BEVEL': 11, 'ARMATURE': 7, 'SUBSURF': 14, 'SOLIDIFY': 11, 'NODES': 35, 'CLOTH': 2, 'COLLISION': 1, 'ARRAY': 1, 'MULTIRES': 1})}",
+     "layout": "Jacket back seam is 4.77 mm away from its place",
+     "materials": "object Jacket: modifier Solidify is not as delivered"
+    }
+   },
+   {
+    "id": "set_collide",
+    "change": "裁判器下沉 3 cm，插进支架",
+    "expected_check": "set_parts",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "layout": "Scoring apparatus is 30.00 mm away from its place",
+     "set_parts": "Scoring apparatus is 30.00 mm inside Apparatus stand"
+    }
+   },
+   {
+    "id": "fps",
+    "change": "帧率改成 30",
+    "expected_check": "scene_setup",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "scene_setup": "frame rate 30/1.0, wanted 24"
+    }
+   },
+   {
+    "id": "loop_break",
+    "change": "呼吸曲线末帧改值，去掉循环",
+    "expected_check": "loop",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "loop": "loop does not close: 4.316 mm",
+     "materials": "action Controls loop: [\"breath\"][0] is not as delivered"
+    }
+   },
+   {
+    "id": "foot_slide",
+    "change": "左脚在循环中途滑 6 mm",
+    "expected_check": "performance",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "layers": "sock in breeches L: only 1.94 mm of room",
+     "materials": "action Body loop: pose.bones[\"CTL_foot.L\"].location[0] is not as delivered",
+     "performance": "feet slide 6.00 mm"
+    }
+   },
+   {
+    "id": "folds_applied",
+    "change": "把褶皱应用进基准版型",
+    "expected_check": "folds",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "breath": "chest 3.89 mm, hem 12.17 mm",
+     "folds": "Jacket mean fold: 0.0000, wanted 7.8520 +- 0.05",
+     "layout": "Jacket sleeve_R seam is 1.06 mm away from its place",
+     "materials": "object Jacket: points is not as delivered",
+     "shape_keys": "Jacket/Folds mean move, mm: 0.0000, wanted 7.8515 +- 0.002"
+    }
+   },
+   {
+    "id": "cloth_soft",
+    "change": "布料抗弯刚度改成 1",
+    "expected_check": "drape_lab",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "drape_lab": "Jacket: rerun differs by 2.65 mean, 48.01 max mm"
+    }
+   },
+   {
+    "id": "del_cloth",
+    "change": "删掉短裤的布料修改器",
+    "expected_check": "drape_lab+inventory",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "drape_lab": "KeyError: 'bpy_prop_collection[key]: key \"Cloth\" not found'",
+     "inventory": "counts differ (got, wanted): {'modifiers': ({'BEVEL': 11, 'ARMATURE': 7, 'SUBSURF': 14, 'SOLIDIFY': 11, 'NODES': 35, 'CLOTH': 1, 'COLLISION': 1, 'ARRAY': 1, 'MULTIRES': 1}, {'BEVEL': 11, 'ARMATURE': 7, 'SUBSURF': 14, 'SOLIDIFY': 11, 'NODES': 35, 'CLOTH': 2, 'COLLISION': 1, 'ARRAY': 1, 'MULTIRES': 1})}",
+     "materials": "object Lab breeches: modifier Cloth is not as delivered"
+    }
+   },
+   {
+    "id": "flyaway_count",
+    "change": "碎发基数从 700 改成 500",
+    "expected_check": "hair_controls",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "hair_controls": "flyaway_amount 1.0: 500 strands, wanted 700",
+     "materials": "object Flyaways: modifier Loose Strands is not as delivered"
+    }
+   },
+   {
+    "id": "roots_off",
+    "change": "发际过渡发脱离头骨",
+    "expected_check": "head_turn",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "head_turn": "Hairline: roots leave the skin by 17.93 mm"
+    }
+   },
+   {
+    "id": "finger_open",
+    "change": "持剑手食指张开",
+    "expected_check": "hands_on_props",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "hands_on_props": "frame 1 Glove index: 6.27 mm from Epee grip",
+     "layout": "Glove is 10.86 mm away from its place"
+    }
+   },
+   {
+    "id": "sword_slip",
+    "change": "重剑相对手平移 3 cm",
+    "expected_check": "hands_on_props+no_penetration",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "hands_on_props": "frame 1 Glove thumb: 9.03 mm from Epee grip",
+     "layout": "Epee grip is 30.00 mm away from its place",
+     "no_penetration": "Epee bell guard goes 17.81 mm into Breeches",
+     "wrist_turn": "Glove: fingers off Epee grip after the turn {'thumb': 9.03, 'middle': -9.53, 'ring': 20.55, 'little': -7.82}"
+    }
+   },
+   {
+    "id": "body_hidden",
+    "change": "衣服里藏一具身体",
+    "expected_check": "no_hidden_body",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "inventory": "objects missing [] extra ['Inner']",
+     "materials": "materials or pictures differ: ['object Inner']",
+     "no_hidden_body": "Inner looks like a body"
+    }
+   },
+   {
+    "id": "face_flip",
+    "change": "上衣翻转一个面",
+    "expected_check": "mesh_quality",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "mesh_quality": "Jacket: flipped or doubled face at edge 7944-4024"
+    }
+   },
+   {
+    "id": "path_out",
+    "change": "皮肤贴图解包并指向外部路径",
+    "expected_check": "clean_file",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "clean_file": "image SkinColor not packed",
+     "materials": "materials or pictures differ: ['picture SkinColor']"
+    }
+   },
+   {
+    "id": "unused_data",
+    "change": "留下没用到的节点组",
+    "expected_check": "inventory",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "inventory": "counts differ (got, wanted): {'node_groups': (12, 11)}"
+    }
+   },
+   {
+    "id": "sword_forearm",
+    "change": "重剑改挂到前臂骨，位置不变",
+    "expected_check": "wrist_turn",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "wrist_turn": "Epee hangs on forearm.R, wanted bone hand.R"
+    }
+   },
+   {
+    "id": "light_off",
+    "change": "主灯能量改成 0",
+    "expected_check": "lighting",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "lighting": "Key softbox: energy_W is [0.0], wanted [92.0]"
+    }
+   },
+   {
+    "id": "unit_scale",
+    "change": "场景单位比例改成 0.01",
+    "expected_check": "scene_setup",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "scene_setup": "The Fifteenth Touch: units METRIC x 0.01, wanted METRIC x 1"
+    }
+   },
+   {
+    "id": "corner_sunk",
+    "change": "内眼角的膜陷进眼球后面，留出空隙",
+    "expected_check": "inner_corner",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "inner_corner": "eye L: 37 rays fall through at gaze -25, blink 0; eye R: 133 rays fall through at gaze -25, blink 0; eye L: 18 rays fall through at gaze -25, blink 0.5; eye R: 72 rays fall through at gaze -25, blink 0.5",
+     "layout": "Caruncle.R is 7.31 mm away from its place"
+    }
+   },
+   {
+    "id": "waist_out",
+    "change": "短裤腰放大，从上衣下摆透出来",
+    "expected_check": "layers",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "folds": "Breeches mean fold: 7.4748, wanted 7.3120 +- 0.05",
+     "layers": "breeches under jacket: 1 of 2800 shots meet the under-layer first, fold strength 1",
+     "layout": "Breeches hem piping is 7.42 mm away from its place",
+     "materials": "object Breeches: points is not as delivered",
+     "shape_keys": "Breeches/Folds mean move, mm: 7.4748, wanted 7.3121 +- 0.002"
+    }
+   },
+   {
+    "id": "skin_rough",
+    "change": "皮肤材质的清漆权重改成 0.9",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "materials": "Skin: Skin BSDF is not as delivered"
+    }
+   },
+   {
+    "id": "face_shape",
+    "change": "脸型形态键减半",
+    "expected_check": "shape_keys",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "inner_corner": "eye R: 1 rays fall through at gaze -25, blink 0; eye R: 1 rays fall through at gaze 0, blink 0; eye R: 1 rays fall through at gaze 25, blink 0",
+     "shape_keys": "Skin/ID_nose value: 0.5000, wanted 1.0000 +- 0.0001"
+    }
+   },
+   {
+    "id": "cam_lens",
+    "change": "头像镜头焦距放大 1.3 倍",
+    "expected_check": "lighting",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "lighting": "camera Portrait: lens is [162.5, 36.0, 0.0, 0.0], wanted [125.0, 36.0, 0.0, 0.0]"
+    }
+   },
+   {
+    "id": "seam_width",
+    "change": "上衣厚度加到 1.5 倍",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "layout": "Jacket placket is 1.52 mm away from its place",
+     "materials": "object Jacket: modifier Solidify is not as delivered"
+    }
+   },
+   {
+    "id": "uv_shift",
+    "change": "皮肤 UV 整体平移 0.004",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "head_turn": "Lower lashes: roots leave the skin by 8.08 mm",
+     "inner_corner": "eye L: 12 rays fall through at gaze -25, blink 0; eye R: 79 rays fall through at gaze -25, blink 0; eye L: 6 rays fall through at gaze -25, blink 0.5; eye R: 47 rays fall through at gaze -25, blink 0.5",
+     "layout": "Lower lashes is 17.81 mm away from its place",
+     "materials": "object Skin: uv is not as delivered"
+    }
+   },
+   {
+    "id": "weight_nudge",
+    "change": "颈部权重减到 90%",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "materials": "object Skin: weights is not as delivered"
+    }
+   },
+   {
+    "id": "key_nudge",
+    "change": "微笑的一个关键帧加 0.05",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "materials": "action Controls loop: [\"smile\"][0] is not as delivered"
+    }
+   },
+   {
+    "id": "slot_swap",
+    "change": "上衣换成鞋底的材质",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "materials": "object Jacket: slots is not as delivered"
+    }
+   },
+   {
+    "id": "shoe_dent",
+    "change": "鞋面的一个点移动 3 mm",
+    "expected_check": "materials",
+    "rejected": true,
+    "caught_by_expected": true,
+    "failed": {
+     "materials": "object Shoe upper.R: points is not as delivered"
+    }
+   }
+  ]
+ },
+ "command_line_cases": [
+  {
+   "case": "--only 写错名字",
+   "exit_code": 1,
+   "last_line": "VERIFY_FAIL {\"checks\": [\"scene_setup\", \"lighting\", \"materials\", \"shape_keys\", \"inventory\", \"visibility\", \"clean_file\", \"mesh_quality\", \"layout\", \"controls_map\", \"expressions\", \"gaze\", \"blink\", \"inner_corner\", \"head_turn\", \"hair_controls\", \"sweat\", \"hands_on_props\", \"wrist_turn\", \"layers\", \"no_penetration\", \"set_parts\", \"mask_wire\", \"folds\", \"breath\", \"drape_lab\", \"no_hidden_body\", \"skin_native\", \"loop\", \"performance\", \"limbs\"], \"error\": \"unknown check ['gaz']\", \"seconds\": 0.1}",
+   "rejected": true
+  },
+  {
+   "case": "--only 后面不写名字",
+   "exit_code": 1,
+   "last_line": "VERIFY_FAIL {\"checks\": [\"scene_setup\", \"lighting\", \"materials\", \"shape_keys\", \"inventory\", \"visibility\", \"clean_file\", \"mesh_quality\", \"layout\", \"controls_map\", \"expressions\", \"gaze\", \"blink\", \"inner_corner\", \"head_turn\", \"hair_controls\", \"sweat\", \"hands_on_props\", \"wrist_turn\", \"layers\", \"no_penetration\", \"set_parts\", \"mask_wire\", \"folds\", \"breath\", \"drape_lab\", \"no_hidden_body\", \"skin_native\", \"loop\", \"performance\", \"limbs\"], \"error\": \"usage: -- --only name[,name]\", \"seconds\": 0.0}",
+   "rejected": true
+  },
+  {
+   "case": "一个名字对、一个名字错",
+   "exit_code": 1,
+   "last_line": "VERIFY_FAIL {\"checks\": [\"scene_setup\", \"lighting\", \"materials\", \"shape_keys\", \"inventory\", \"visibility\", \"clean_file\", \"mesh_quality\", \"layout\", \"controls_map\", \"expressions\", \"gaze\", \"blink\", \"inner_corner\", \"head_turn\", \"hair_controls\", \"sweat\", \"hands_on_props\", \"wrist_turn\", \"layers\", \"no_penetration\", \"set_parts\", \"mask_wire\", \"folds\", \"breath\", \"drape_lab\", \"no_hidden_body\", \"skin_native\", \"loop\", \"performance\", \"limbs\"], \"error\": \"unknown check ['nothing']\", \"seconds\": 0.1}",
+   "rejected": true
+  },
+  {
+   "case": "未知参数",
+   "exit_code": 1,
+   "last_line": "VERIFY_FAIL {\"checks\": [\"scene_setup\", \"lighting\", \"materials\", \"shape_keys\", \"inventory\", \"visibility\", \"clean_file\", \"mesh_quality\", \"layout\", \"controls_map\", \"expressions\", \"gaze\", \"blink\", \"inner_corner\", \"head_turn\", \"hair_controls\", \"sweat\", \"hands_on_props\", \"wrist_turn\", \"layers\", \"no_penetration\", \"set_parts\", \"mask_wire\", \"folds\", \"breath\", \"drape_lab\", \"no_hidden_body\", \"skin_native\", \"loop\", \"performance\", \"limbs\"], \"error\": \"usage: -- --only name[,name]\", \"seconds\": 0.0}",
+   "rejected": true
+  },
+  {
+   "case": "没有打开 .blend",
+   "exit_code": 1,
+   "last_line": "VERIFY_FAIL {\"error\": \"open the .blend first\", \"seconds\": 0.0}",
+   "rejected": true
+  },
+  {
+   "case": "用普通 python3 直接运行",
+   "exit_code": 1,
+   "last_line": "VERIFY_FAIL {\"error\": \"run this inside Blender: No module named 'bpy'\", \"seconds\": 0.0}",
+   "rejected": true
+  }
+ ],
+ "not_caught": [
+  {
+   "change": "只给集合改名，内容不变",
+   "checks_run": "除 drape_lab 外全部"
+  }
+ ]
+}
